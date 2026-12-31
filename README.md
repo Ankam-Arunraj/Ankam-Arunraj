@@ -1,4 +1,4 @@
-[![Ankam Arunraj — freelance full-stack developer at ArunDev](./assets/arundev.svg)](https://ankam-arunraj.vercel.app/)
+[![Ankam Arunraj — freelance full-stack developer at ArunDev](https://raw.githubusercontent.com/Ankam-Arunraj/Ankam-Arunraj/eb6f21a6aa26c7f700f2d813a34d214ee6b9484c/assets/arundev.svg)](https://ankam-arunraj.vercel.app/)
 
 **[Visit ArunDev](https://ankam-arunraj.vercel.app/)** &nbsp; · &nbsp; **[Discuss a project](https://ankam-arunraj.vercel.app/#contact)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ankam-arunraj-b7b7a4267/)
 
